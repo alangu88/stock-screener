@@ -19,9 +19,9 @@ them by quality adjusted for the market regime.
 > Generated on demand via the **Daily Screen** workflow or `python scripts/generate_snapshot.py`. Mechanical, research-only.
 
 <!-- SCREENER:START -->
-![Regime](https://img.shields.io/badge/regime-Risk--On-informational) ![Watchlist](https://img.shields.io/badge/watchlist-17-blue) ![Adds](https://img.shields.io/badge/adds-0-success)
+![Regime](https://img.shields.io/badge/regime-Neutral-informational) ![Watchlist](https://img.shields.io/badge/watchlist-17-blue) ![Adds](https://img.shields.io/badge/adds-0-success)
 
-_Last updated: 2026-12-03 20:08 UTC_
+_Last updated: 2026-12-19 20:09 UTC_
 
 > **Parameters:** Signal model ma_dc_volume_regime · Gates conf ≥ 80 & R/R ≥ 2.5 · Min avg volume 500,000
 
@@ -29,23 +29,23 @@ _Last updated: 2026-12-03 20:08 UTC_
 
 | Ticker | Setup | Confidence | R/R | Entry | Stop | Target | Rank Score | Beta | ATR % | Dist 200D % | Return 3M | Div Yield | Dollar ADV | Sector | Actionable |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| AAPL | Avoid | 0 | 9.65 | 346.27 | 342.59 | 381.77 | 0.00 | 0.56 | 2.19% | 12.94% | 5.50% | 0.30% | 14,890,127,423 | Technology | No |
-| AMZN | Avoid | 0 | 8.61 | 258.57 | 253.23 | 304.55 | 0.00 | 1.26 | 3.81% | 4.59% | -0.13% | 0.00% | 11,390,169,397 | Consumer Cyclical | No |
-| APP | Avoid | 0 | 4.43 | 400.73 | 352.64 | 613.75 | 0.00 | 1.39 | 6.02% | -0.77% | 27.79% | 0.00% | 2,029,361,437 | Communication Services | No |
-| ASTS | Avoid | 0 | 6.04 | 30.82 | 27.12 | 53.17 | 0.00 | 3.57 | 10.72% | -55.39% | -50.39% | 0.00% | 550,107,010 | Technology | No |
-| BABA | Avoid | 0 | 4.25 | 87.23 | 80.13 | 117.44 | 0.00 | 1.00 | 3.83% | -26.02% | -21.98% | 8.21% | 899,122,072 | Consumer Cyclical | No |
-| CRDO | Avoid | 0 | 6.13 | 111.76 | 98.35 | 193.98 | 0.00 | 3.52 | 12.50% | -38.13% | -31.93% | 0.00% | 987,163,744 | Technology | No |
-| CRWV | Avoid | 0 | 4.10 | 54.92 | 48.33 | 81.91 | 0.00 | 3.69 | 11.12% | -36.25% | -35.05% | 0.00% | 3,265,976,105 | Technology | No |
-| GOOGL | Avoid | 0 | 2.21 | 291.07 | 259.93 | 359.77 | 0.00 | 1.27 | 3.84% | -13.35% | -15.01% | 0.29% | 10,066,057,868 | Communication Services | No |
-| IREN | Avoid | 0 | 8.96 | 16.31 | 14.35 | 33.84 | 0.00 | 4.13 | 13.92% | -59.86% | -60.85% | 0.00% | 1,096,310,384 | Financial Services | No |
-| META | Avoid | 0 | 14.25 | 629.83 | 621.24 | 752.22 | 0.00 | 1.40 | 3.82% | 0.41% | 3.14% | 0.32% | 12,512,582,504 | Communication Services | No |
-| MSFT | Avoid | 0 | 15.07 | 467.91 | 461.70 | 561.55 | 0.00 | 0.91 | 3.26% | 4.71% | -8.27% | 0.78% | 11,810,024,386 | Technology | No |
-| NFLX | Avoid | 0 | 3.58 | 59.24 | 56.09 | 70.49 | 0.00 | 0.35 | 3.18% | -25.18% | -28.35% | 0.00% | 2,380,270,345 | Communication Services | No |
-| NVDA | Avoid | 0 | 5.32 | 149.62 | 131.67 | 245.12 | 0.00 | 2.42 | 7.59% | -25.93% | -34.50% | 0.34% | 31,983,484,207 | Technology | No |
-| ORCL | Avoid | 0 | 4.58 | 108.23 | 97.50 | 157.37 | 0.00 | 2.31 | 6.79% | -28.43% | -29.74% | 1.87% | 3,752,728,996 | Technology | No |
-| RKLB | Avoid | 0 | 9.80 | 60.65 | 57.98 | 86.79 | 0.00 | 3.50 | 7.75% | -21.23% | -4.95% | 0.00% | 1,167,319,159 | Industrials | No |
-| TSLA | Avoid | 0 | 1.94 | 424.82 | 377.10 | 517.17 | 0.00 | 2.12 | 4.26% | 11.45% | 12.87% | 0.00% | 15,255,654,892 | Consumer Cyclical | No |
-| VST | Avoid | 0 | 2.69 | 134.32 | 118.20 | 177.70 | 0.00 | 1.51 | 4.77% | -10.36% | -6.86% | 0.68% | 888,547,923 | Utilities | No |
+| AAPL | Avoid | 0 | 2.29 | 337.76 | 321.34 | 375.39 | 0.00 | 0.57 | 2.20% | 8.73% | -0.36% | 0.32% | 15,865,317,220 | Technology | No |
+| AMZN | Avoid | 0 | 3.98 | 264.38 | 254.49 | 303.76 | 0.00 | 1.22 | 3.18% | 5.88% | 2.29% | 0.00% | 12,086,374,624 | Consumer Cyclical | No |
+| APP | Avoid | 0 | 2.55 | 491.71 | 432.70 | 642.10 | 0.00 | 1.33 | 5.52% | 21.73% | 48.93% | 0.00% | 2,634,317,594 | Communication Services | No |
+| ASTS | Avoid | 0 | 4.88 | 28.12 | 24.75 | 44.58 | 0.00 | 3.45 | 9.74% | -57.19% | -54.56% | 0.00% | 507,333,575 | Technology | No |
+| BABA | Avoid | 0 | 13.31 | 83.64 | 81.48 | 112.37 | 0.00 | 0.96 | 3.24% | -27.01% | -27.74% | 8.66% | 881,263,151 | Consumer Cyclical | No |
+| CRDO | Avoid | 0 | 5.26 | 102.41 | 90.12 | 167.08 | 0.00 | 3.56 | 10.82% | -42.91% | -45.31% | 0.00% | 901,100,707 | Technology | No |
+| CRWV | Avoid | 0 | 6.69 | 55.51 | 51.83 | 80.13 | 0.00 | 3.60 | 9.43% | -33.82% | -35.02% | 0.00% | 3,703,863,006 | Technology | No |
+| GOOGL | Avoid | 0 | 1.77 | 282.49 | 256.49 | 328.46 | 0.00 | 1.26 | 3.56% | -15.47% | -20.42% | 0.31% | 10,542,950,171 | Communication Services | No |
+| IREN | Avoid | 0 | 6.69 | 14.18 | 12.48 | 25.57 | 0.00 | 3.94 | 12.53% | -63.66% | -69.98% | 0.00% | 1,070,632,620 | Financial Services | No |
+| META | Avoid | 0 | 2.28 | 712.46 | 643.30 | 870.16 | 0.00 | 1.34 | 3.59% | 13.44% | -3.88% | 0.30% | 13,642,150,303 | Communication Services | No |
+| MSFT | Avoid | 0 | 19.57 | 452.15 | 445.53 | 581.76 | 0.00 | 0.98 | 3.42% | 0.61% | -9.86% | 0.84% | 12,381,737,830 | Technology | No |
+| NFLX | Avoid | 0 | 1.96 | 61.53 | 57.45 | 69.53 | 0.00 | 0.41 | 3.23% | -20.74% | -16.13% | 0.00% | 2,619,551,710 | Communication Services | No |
+| NVDA | Avoid | 0 | 4.52 | 141.22 | 124.27 | 217.87 | 0.00 | 2.50 | 6.69% | -29.01% | -37.89% | 0.38% | 36,329,211,074 | Technology | No |
+| ORCL | Avoid | 0 | 10.01 | 120.46 | 116.61 | 158.96 | 0.00 | 2.19 | 5.81% | -19.01% | -18.91% | 1.67% | 4,667,499,963 | Technology | No |
+| RKLB | Avoid | 0 | 4.97 | 59.93 | 54.67 | 86.07 | 0.00 | 3.24 | 7.32% | -21.35% | -14.25% | 0.00% | 1,104,039,935 | Industrials | No |
+| TSLA | Avoid | 0 | 5.32 | 393.33 | 376.99 | 480.23 | 0.00 | 2.00 | 4.70% | 3.76% | 4.80% | 0.00% | 14,505,976,078 | Consumer Cyclical | No |
+| VST | Avoid | 0 | 4.17 | 139.86 | 133.82 | 165.08 | 0.00 | 1.43 | 4.43% | -5.33% | -0.65% | 0.67% | 815,888,139 | Utilities | No |
 
 #### Recommended adds (clear the screen gates)
 
